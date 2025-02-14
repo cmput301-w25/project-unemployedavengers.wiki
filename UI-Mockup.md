@@ -1,6 +1,7 @@
 ![MoodTracker](https://github.com/user-attachments/assets/47c29a05-8e4c-4747-85f3-a62998970b55)
 
-<img width="561" alt="Screenshot 2025-02-14 at 3 39 33 PM" src="https://github.com/user-attachments/assets/f34e3758-2c61-40c3-9919-665ec42d7baa" />
+<img width="649" alt="Screenshot 2025-02-14 at 3 41 51 PM" src="https://github.com/user-attachments/assets/e09d1482-c21d-4abe-bd4f-4f2f0b28a13f" />
+
 
 
 if image is unclear, please go to https://www.figma.com/design/p3Q2kIYqsVmzzLyDce5w95/MoodTracker?t=ouju1fN4DX15FzPc-1
