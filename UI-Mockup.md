@@ -1,18 +1,19 @@
 UI MOCKS
-<img width="704" alt="Screenshot 2025-02-14 at 3 23 07 PM" src="https://github.com/user-attachments/assets/ea9f92b0-7ad3-41b5-b18b-2cfe95036d2d" />
+<img width="540" alt="Screenshot 2025-02-14 at 3 47 48 PM" src="https://github.com/user-attachments/assets/12096ce3-2080-4a2b-99e5-b717f2f1d33f" />
+<img width="198" alt="Screenshot 2025-02-14 at 3 47 41 PM" src="https://github.com/user-attachments/assets/79d7fcaa-46c5-4d81-9c90-029b20f4112a" />
+<img width="595" alt="Screenshot 2025-02-14 at 3 47 37 PM" src="https://github.com/user-attachments/assets/9250a369-d03b-4832-83cd-2045f37bd436" />
 
-<img width="689" alt="Screenshot 2025-02-14 at 3 23 14 PM" src="https://github.com/user-attachments/assets/8456d695-d18e-4e41-aaf8-dba7bf4deee7" />
-<img width="378" alt="Screenshot 2025-02-14 at 3 24 23 PM" src="https://github.com/user-attachments/assets/0211287d-1802-407c-82a9-5765d4299fc8" />
-<img width="423" alt="Screenshot 2025-02-14 at 3 24 32 PM" src="https://github.com/user-attachments/assets/d70baab1-668d-4420-a400-b63a144456d8" />
-<img width="536" alt="Screenshot 2025-02-14 at 3 24 40 PM" src="https://github.com/user-attachments/assets/f399e7a1-923f-4c23-b1ec-061f82be6d59" />
+<img width="596" alt="Screenshot 2025-02-14 at 3 47 26 PM" src="https://github.com/user-attachments/assets/0158bcd2-5132-4faf-acf3-eb5dd1bcf6ad" />
+<img width="642" alt="Screenshot 2025-02-14 at 3 47 14 PM" src="https://github.com/user-attachments/assets/31f1c1c4-dc05-4a68-a808-2c302ada7611" />
+<img width="522" alt="Screenshot 2025-02-14 at 3 47 03 PM" src="https://github.com/user-attachments/assets/ac1dca36-975d-4153-ba0c-3ecab1bd1439" />
+<img width="463" alt="Screenshot 2025-02-14 at 3 46 58 PM" src="https://github.com/user-attachments/assets/7f8c488d-e49c-4c06-9eed-eef1a58dca26" />
+<img width="408" alt="Screenshot 2025-02-14 at 3 46 52 PM" src="https://github.com/user-attachments/assets/67646fde-fc50-4c30-accf-4b23d9612cf1" />
+<img width="559" alt="Screenshot 2025-02-14 at 3 46 48 PM" src="https://github.com/user-attachments/assets/2010cd2a-2f4b-4799-8fe7-4571fb7bbfae" />
 
+<img width="526" alt="Screenshot 2025-02-14 at 3 46 41 PM" src="https://github.com/user-attachments/assets/df29c547-e9b3-4f58-95de-b2f62087532f" />
+<img width="527" alt="Screenshot 2025-02-14 at 3 46 31 PM" src="https://github.com/user-attachments/assets/7652d067-f638-47eb-b723-19c91ca8023b" />
 
-<img width="649" alt="Screenshot 2025-02-14 at 3 41 51 PM" src="https://github.com/user-attachments/assets/e09d1482-c21d-4abe-bd4f-4f2f0b28a13f" />
-<img width="627" alt="Screenshot 2025-02-14 at 3 24 51 PM" src="https://github.com/user-attachments/assets/73e2c158-1ae2-4104-8114-09b98224b24b" />
-<img width="580" alt="Screenshot 2025-02-14 at 3 25 00 PM" src="https://github.com/user-attachments/assets/a08ec9e2-b323-48b6-8343-7ef2eb3e7483" />
-
-<img width="593" alt="Screenshot 2025-02-14 at 3 25 05 PM" src="https://github.com/user-attachments/assets/24a10b04-4cfc-4b15-8a9f-2a7208ad2699" />
-<img width="557" alt="Screenshot 2025-02-14 at 3 25 35 PM" src="https://github.com/user-attachments/assets/7d155a90-1e0b-4041-9add-8e7d7f16dbce" />
+UI SEQUENCE
 
 
 if image is unclear, please go to https://www.figma.com/design/p3Q2kIYqsVmzzLyDce5w95/MoodTracker?t=ouju1fN4DX15FzPc-1
