@@ -1,4 +1,5 @@
 UI MOCKS
+
 <img width="540" alt="Screenshot 2025-02-14 at 3 47 48 PM" src="https://github.com/user-attachments/assets/12096ce3-2080-4a2b-99e5-b717f2f1d33f" />
 <img width="198" alt="Screenshot 2025-02-14 at 3 47 41 PM" src="https://github.com/user-attachments/assets/79d7fcaa-46c5-4d81-9c90-029b20f4112a" />
 <img width="595" alt="Screenshot 2025-02-14 at 3 47 37 PM" src="https://github.com/user-attachments/assets/9250a369-d03b-4832-83cd-2045f37bd436" />
@@ -14,6 +15,7 @@ UI MOCKS
 <img width="527" alt="Screenshot 2025-02-14 at 3 46 31 PM" src="https://github.com/user-attachments/assets/7652d067-f638-47eb-b723-19c91ca8023b" />
 
 UI SEQUENCE
+
 <img width="611" alt="Screenshot 2025-02-14 at 3 50 58 PM" src="https://github.com/user-attachments/assets/2e2b6bc5-213d-4dea-bf00-5b86fb9b8007" />
 
 
