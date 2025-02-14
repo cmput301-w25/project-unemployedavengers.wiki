@@ -1,8 +1,6 @@
 UI MOCKS
 <img width="704" alt="Screenshot 2025-02-14 at 3 23 07 PM" src="https://github.com/user-attachments/assets/ea9f92b0-7ad3-41b5-b18b-2cfe95036d2d" />
 
-
-<img width="704" alt="Screenshot 2025-02-14 at 3 23 07 PM" src="https://github.com/user-attachments/assets/6303be95-5dd1-403b-b925-13241dc0e2c4" />
 <img width="689" alt="Screenshot 2025-02-14 at 3 23 14 PM" src="https://github.com/user-attachments/assets/8456d695-d18e-4e41-aaf8-dba7bf4deee7" />
 <img width="378" alt="Screenshot 2025-02-14 at 3 24 23 PM" src="https://github.com/user-attachments/assets/0211287d-1802-407c-82a9-5765d4299fc8" />
 <img width="423" alt="Screenshot 2025-02-14 at 3 24 32 PM" src="https://github.com/user-attachments/assets/d70baab1-668d-4420-a400-b63a144456d8" />
