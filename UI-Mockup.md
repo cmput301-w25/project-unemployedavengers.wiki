@@ -3,6 +3,7 @@
 if image is unclear, please go to https://www.figma.com/design/p3Q2kIYqsVmzzLyDce5w95/MoodTracker?t=ouju1fN4DX15FzPc-1
 
 
+A closer screenshot of the ui sequence
 
 <img width="852" alt="Screenshot 2025-02-14 at 3 07 11 PM" src="https://github.com/user-attachments/assets/43b2a293-250b-4534-905a-642fa2b03bd1" />
 <img width="1160" alt="Screenshot 2025-02-14 at 3 07 28 PM" src="https://github.com/user-attachments/assets/775bdbf1-15cf-44ea-b8ad-2a47c95ba9ae" />
