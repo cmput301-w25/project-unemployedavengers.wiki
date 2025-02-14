@@ -14,6 +14,7 @@ UI MOCKS
 <img width="527" alt="Screenshot 2025-02-14 at 3 46 31 PM" src="https://github.com/user-attachments/assets/7652d067-f638-47eb-b723-19c91ca8023b" />
 
 UI SEQUENCE
+<img width="611" alt="Screenshot 2025-02-14 at 3 50 58 PM" src="https://github.com/user-attachments/assets/2e2b6bc5-213d-4dea-bf00-5b86fb9b8007" />
 
 
 if image is unclear, please go to https://www.figma.com/design/p3Q2kIYqsVmzzLyDce5w95/MoodTracker?t=ouju1fN4DX15FzPc-1
