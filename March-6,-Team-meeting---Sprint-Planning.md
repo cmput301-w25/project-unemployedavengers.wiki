@@ -8,7 +8,7 @@ What was completed:
 * Levi: Add mood event function (mood, trigger, situation), view mood function, navigation from add mood button to input dialog, spinner adapter + customization color. All of US section 1 1 to 3.
 * Hans: Implement mood array adapter that connects the array to listview, update UML and CRC.
 * Zarin: Input dialog xml
-*Tashrif: Unit Test and UI Test
+* Tashrif: Unit Test and UI Test
 
 Planning:
 * Kevin: Implement friend requests, top navigation bar UI and its functionality, fix UI margin and padding, and create notifications UI.
