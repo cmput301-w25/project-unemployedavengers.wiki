@@ -21,5 +21,5 @@
     Hans: US section 1 4 to 6 US
   * Group 1 (Zarin, Tashrif) 
     > Implement all of US section 2 and US 4.1.1.1
-    Zarin: implmeneted the beginning of US section 2
+    Zarin: implmeneted the beginning of US section 2 (The input dialog xml and starting of the input fragment)
     Tashrif: implement 4.1.1.1
