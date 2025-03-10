@@ -10,9 +10,10 @@
 
 - Planning
   * Group 1 (Kevin, Ethan) 
-    > Implement log in/sign up/setting up database/US section 3/etc.
-    Kevin:
-    Ethan:
+    > Implement user/log in/sign up/setting up database/US section 3/etc.
+    > Implement UI in xml and navigation bars
+    Kevin: UI and navigation bars
+    Ethan: Database, user, login, signup
 
   * Group 2 (Levi, Hans) 
     > Implement all of US section 1
