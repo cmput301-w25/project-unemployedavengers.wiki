@@ -20,6 +20,6 @@
     Levi: US section 1 1 to 3 US
     Hans: US section 1 4 to 6 US
   * Group 1 (Zarin, Tashrif) 
-    > Implement all of US section 2
-    Zarin:
-    Tashrif:
+    > Implement all of US section 2 and US 4.1.1.1
+    Zarin: implmeneted the beginning of US section 2
+    Tashrif: implement 4.1.1.1
