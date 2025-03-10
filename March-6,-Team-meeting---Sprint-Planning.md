@@ -15,5 +15,5 @@ Planning:
 * Ethan: Update CRC, UML
 * Levi: implement the rest of the US section 1. Update GitHub issues.
 * Hans: Update CRC, UML, UI mocks according to new changes. Update Github issues.
-* Zarin:
+* Zarin: Finish US section 2
 * Tashrif:Go through the codes and update UI and Unit test if needed.
