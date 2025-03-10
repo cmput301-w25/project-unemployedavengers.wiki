@@ -10,7 +10,7 @@
 
 - Planning
   * Group 1 (Kevin, Ethan) 
-    > Implement log in/sign up/setting up database/etc.
+    > Implement log in/sign up/setting up database/US section 3/etc.
     Kevin:
     Ethan:
 
