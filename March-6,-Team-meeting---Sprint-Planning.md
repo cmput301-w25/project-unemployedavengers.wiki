@@ -3,10 +3,10 @@
 We demoed our app (what was working at the time) to the TA and that was about it for the meeting.
 
 What was completed:
-* Kevin: Completed most of the fragments' UI, navigation graph, and the bottom navigation bar UI along with its functionality.
+* Kevin: Complete most of the fragments' UI, navigation graph, and the bottom navigation bar UI along with its functionality, update UML and CRC.
 * Ethan: Set up database, DAO, user, login and signup fragments, navigation graph, as well as user search functionality.
 * Levi: Add mood event function (mood, trigger, situation), view mood function, navigation from add mood button to input dialog, spinner adapter + customization color. All of US section 1 1 to 3.
-* Hans: Mood array adapter that connects the array to listview
+* Hans: Implement mood array adapter that connects the array to listview, update UML and CRC.
 * Zarin: Input dialog xml
 *Tashrif: Unit Test and UI Test
 
