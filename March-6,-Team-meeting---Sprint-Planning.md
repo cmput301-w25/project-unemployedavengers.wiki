@@ -11,7 +11,7 @@ What was completed:
 * Tashrif: Unit Test and UI Test
 
 Planning:
-* Kevin: Implement friend requests, top navigation bar UI and its functionality, fix UI margin and padding, and create notifications UI.
+* Kevin: Update CRC, UML
 * Ethan: Update CRC, UML
 * Levi: implement the rest of the US section 1. Update GitHub issues.
 * Hans: Update CRC, UML, UI mocks according to new changes. Update Github issues.
