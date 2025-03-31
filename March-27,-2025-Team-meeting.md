@@ -41,7 +41,7 @@ Ethan:
 Hans:
 
 ***
-Kevin: Fix follow logic flaw and update Figma.
+Kevin: Fix follow logic flaw, tweak app UI, and update Figma.
 
 ***
 Tashrif:
