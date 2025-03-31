@@ -8,7 +8,7 @@ Levi: Completed Section 1 to 2 of Unit testing + Filter reason + Public versus p
 ***
 
 Zarin:
-* Implemented Comments and replies functionality
+* Implemented Comments functionality
 * Implemented functionality so that user can upload their avatar
 * Changed UI slightly 
 ***
@@ -31,8 +31,8 @@ Levi: Continue to implement unit testing, hopefully finishing section 3 and 4. #
 ***
 
 Zarin:
-* Implemented functionality so that everyone can see the avatars of themselves and their searched-users/friends
-* Started implementing wow-factor; replying and liking a comment
+* Continue implementing functionality so that everyone can see the avatars of themselves and their searched-users/friends
+* Starting  of implementing wow-factor; replying and liking a comment
 * More UI fixes
 
 ***
