@@ -17,7 +17,7 @@ Ethan:
 Hans:
 
 ***
-Kevin:
+Kevin: Implemented follow request accepting and rejecting, top navigation bar UI and functionality, and viewing other users' profiles.
 
 ***
 Tashrif:
@@ -41,7 +41,7 @@ Ethan:
 Hans:
 
 ***
-Kevin:
+Kevin: Fix follow logic flaw and update Figma.
 
 ***
 Tashrif:
