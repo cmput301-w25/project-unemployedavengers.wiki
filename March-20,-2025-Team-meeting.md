@@ -1,6 +1,7 @@
 Went over what we each did and what we will do next
 
 What we did so far:
+
 **Zarin**
 * Commenting UI done
 * Commenting functionality also done
@@ -9,6 +10,7 @@ What we did so far:
 
 
 What we will do next:
+
 **Zarin**
 * Continue implementing commenting/replying functionality
 * Change UIs
