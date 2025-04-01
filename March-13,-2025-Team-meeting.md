@@ -6,6 +6,9 @@ What we have done so far:
 * User story 2 done
 * Input dialog fragment UI and functionality
 
+**Tashrif**
+* finished friends mood history part and working on comment part
+
 
 What we will do:
 **Zarin and Tashrif**
@@ -14,3 +17,8 @@ What we will do:
 **Zarin**
 * Will work on implementing the functionality to upload avatar 
 * Fix logic flaws
+
+**Tashrif**
+* Will work on Public and Private mood filter*
+* Will work on comment
+* will help for unfinished works
