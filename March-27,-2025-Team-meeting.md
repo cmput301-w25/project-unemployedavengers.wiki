@@ -21,7 +21,8 @@ Ethan:
 ***
 
 Hans:
-* Bug fixing filter.
+* Bug fixing filter. 
+* Follow filter.
 ***
 Kevin: Implemented follow request accepting and rejecting, top navigation bar UI and functionality, and viewing other users' profiles.
 
@@ -53,6 +54,7 @@ Ethan:
 Hans:
 * CRC update
 * UML update
+* Follow filter continue to implement
 
 ***
 Kevin: Fix follow logic flaw, tweak app UI, and update Figma.
