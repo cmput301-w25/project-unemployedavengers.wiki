@@ -7,6 +7,11 @@ What we did so far:
 * Commenting functionality also done
 * User viewing other users' comments done
 
+**Tashrif**
+*Hiding private moods and showing public moods.
+*Did my comment part.
+
+
 
 
 What we will do next:
@@ -16,3 +21,7 @@ What we will do next:
 * Change UIs
 * Work on user uploading avatars
 * Offline behaviour
+
+**Tashrif**
+* UI test
+* Unit Test
