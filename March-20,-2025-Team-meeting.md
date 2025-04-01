@@ -15,3 +15,4 @@ What we will do next:
 * Continue implementing commenting/replying functionality
 * Change UIs
 * Work on user uploading avatars
+* Offline behaviour
