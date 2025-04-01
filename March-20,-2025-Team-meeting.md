@@ -1,6 +1,6 @@
 Went over what we each did and what we will do next
 
-What we did so far:
+**What we did so far:**
 
 
 ***
@@ -38,7 +38,12 @@ Ethan:
 ***
 Hans: Filter 4.2.1 + 4.3.1
 
-What was not completed:
+***
+
+***
+
+**What was not completed:**
+
 Zarin: 5.7.2, did not do due to midterm
 
 ***
@@ -50,7 +55,9 @@ Levi: did not start Ui testing due to midterm
 Tashrif: did not do 3.3.1 because it is given to Kevin to do. Instead helped around with other things such as UI changes, update small changes due to project description change.
 
 
-What we will do next:
+***
+
+**What we will do next:**
 
 ***
 
@@ -64,3 +71,20 @@ Zarin
 Tashrif
 * UI test
 * Unit Test
+
+
+***
+Levi:
+* UI test from section 1 to 3
+
+***
+Hans:
+* Filter for followed mood. 5.4.1 - 5.6.1
+
+***
+Ethan:
+* bug fixing for map, waiting for follow filter to be done
+
+***
+Kevin:
+* Implement actual profile viewing of others. 3.3.1
