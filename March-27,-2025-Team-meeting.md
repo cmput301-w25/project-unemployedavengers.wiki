@@ -21,7 +21,7 @@ Hans:
 Kevin: Implemented follow request accepting and rejecting, top navigation bar UI and functionality, and viewing other users' profiles.
 
 ***
-Tashrif:
+Tashrif: Implemented comments, following mood history implemented, Did couple of UI tests.
 
 
 - What everyone plan to do:
@@ -45,5 +45,5 @@ Hans:
 Kevin: Fix follow logic flaw, tweak app UI, and update Figma.
 
 ***
-Tashrif:
+Tashrif: Do rest of UI tests and unit test
 
