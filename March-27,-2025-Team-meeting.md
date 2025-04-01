@@ -11,6 +11,7 @@ Zarin:
 * Implemented Comments functionality
 * Implemented functionality so that user can upload their avatar
 * Changed UI slightly 
+* Offline behaviour works
 ***
 Ethan:
 ***
