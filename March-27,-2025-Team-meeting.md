@@ -5,29 +5,29 @@
 
 ***
 
-Levi: Completed Section 1 to 2 of Unit testing  
+Levi: Completed Section 1 to 2 of UI testing  #219
 
 ***
 
 Zarin:
-* Implemented Comments functionality
-* Implemented functionality so that user can upload their avatar
+* Implemented Comments functionality #156 #250
+* Implemented functionality so that user can upload their avatar #229
 * Changed UI slightly 
-* Offline behaviour works
+* Offline behaviour works #26
 ***
 Ethan:
-* added colour for map markers to be consistent with mood
-* updated map according to follow mood
+* added colour for map markers to be consistent with mood #25
+* updated map according to follow mood #24 #25
 ***
 
 Hans:
-* Bug fixing filter. 
-* Follow filter.
+* Bug fixing filter. #14 #15
+* Follow filter.#20 #21 #22
 ***
-Kevin: Implemented follow request accepting and rejecting, top navigation bar UI and functionality, and viewing other users' profiles.
+Kevin: Implemented follow request accepting and rejecting, top navigation bar UI and functionality, and viewing other users' profiles. #154 #17
 
 ***
-Tashrif: Implemented comments, following mood history implemented, Did couple of UI tests.
+Tashrif: Implemented comments, following mood history implemented, Did couple of UI tests. #156 #250
 
 
 **- What everyone plan to do:**
@@ -36,15 +36,15 @@ Tashrif: Implemented comments, following mood history implemented, Did couple of
 ***
 
 Levi: 
-* Continue to implement unit testing, hopefully finishing section 3 and 4. #219. Write javadocs/comments.#223
+* Continue to implement UI testing, hopefully finishing section 3 and 4. #219. Write javadocs/comments.#223
 
 ***
 
 Zarin:
-* Continue implementing functionality so that everyone can see the avatars of themselves and their searched-users/friends
-* Starting  of implementing wow-factor; replying and liking a comment
+* Continue implementing functionality so that everyone can see the avatars of themselves and their searched-users/friends #229
+* Starting  of implementing wow-factor; replying and liking a comment #229
 * More UI fixes
-* Wow factors
+* Wow factors #229
 
 ***
 Ethan:
@@ -54,13 +54,13 @@ Ethan:
 Hans:
 * CRC update
 * UML update
-* Follow filter continue to implement
+* Follow filter continue to implement #20 #21 #22
 
 ***
-Kevin: Fix follow logic flaw, tweak app UI, and update Figma.
+Kevin: Fix follow logic flaw, tweak app UI, and update Figma. #154 #17
 
 ***
-Tashrif: Do rest of UI tests and unit test
+Tashrif: Do rest of UI tests and unit test #219
 
 
 ***
