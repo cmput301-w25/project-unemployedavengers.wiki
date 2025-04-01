@@ -5,39 +5,39 @@ Went over what we each did and what we will do next
 
 ***
 Zarin:
-* Commenting UI done 
-* Commenting functionality also done
-* User viewing other users' comments done
-* Offline functionality started
-* Updated reason field
+* Commenting UI done #250 #251
+* Commenting functionality also done #250 #251
+* User viewing other users' comments done #251
+* Offline functionality started #26
+* Updated reason field #9
 
 ***
 
 Tashrif
-*Hiding private moods and showing public moods.
-*Did my comment part.
-* Filter through follow list for public vs private and 3 mood at most. 3.3.1
+*Hiding private moods and showing public moods. #19
+*Did my comment part. #250
+* Filter through follow list for public vs private and 3 mood at most.#19
 
 ***
 Levi: 
-* 1.7.1
-* Filter template + 4.4.1
-* Remove trigger
+* 1.7.1 #151
+* Filter template + 4.4.1 #16
+* Remove trigger #2
 
 ***
 Kevin:
 * Top nav bar UI
-* Follow + Request 
-* Profile UI update
+* Follow + Request #17 #18
+* Profile UI update #153
 
 
 ***
 Ethan:
 * Basic functionality for 6.1.1, 6.2.1, 6.3.1, 6.4.1, some minor bug persist
-
+#27 #23 #24 #25
 ***
 Hans: Filter 4.2.1 + 4.3.1
-
+#14 #15
 ***
 
 ***
@@ -62,24 +62,24 @@ Tashrif: did not do 3.3.1 because it is given to Kevin to do. Instead helped aro
 ***
 
 Zarin
-* Continue implementing commenting/replying functionality
+* Continue implementing commenting/replying functionality #250 #251
 * Change UIs
-* Work on user uploading avatars
-* Offline behaviour
+* Work on user uploading avatars #229
+* Offline behaviour #26
 
 ***
 Tashrif
-* UI test
-* Unit Test
+* UI test #237
+* Unit Test #219
 
 
 ***
 Levi:
-* UI test from section 1 to 3
+* UI test from section 1 to 3 #219
 
 ***
 Hans:
-* Filter for followed mood. 5.4.1 - 5.6.1
+* Filter for followed mood. 5.4.1 - 5.6.1 #20 #21 #22
 
 ***
 Ethan:
@@ -87,4 +87,4 @@ Ethan:
 
 ***
 Kevin:
-* Implement actual profile viewing of others. 3.3.1
+* Implement actual profile viewing of others. 3.3.1 #153
